@@ -1,0 +1,13 @@
+stop_id,stop_name,stop_lat,stop_lon,location_type,parent_station
+1,Pandit Nehru Bus Station,16.509651,80.616864,1,
+2,PNBS Platform 1, , ,0,1
+3,PNBS Platform 2, , ,0,1
+4,PNBS Platform 3, , ,0,1
+5,PNBS Platform 4, , ,0,1
+6,PNBS Platform 5, , ,0,1
+7,PNBS alight point, , ,0,1
+8,Challapalli Bunglow, , ,0
+9,Durga Supermarket, , ,0
+10,Governorpet, , ,0
+11,Buckinghampeta Post office, , ,0
+12,Government Press,16.527816,80.638875,0

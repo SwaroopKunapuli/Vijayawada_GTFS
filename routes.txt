@@ -1,0 +1,7 @@
+route_id,route_long_name,route_desc,route_type
+1,Bus Number 3, Kabela to Government Press,3
+2,Bus Number 5, Kabela to Autonagar,3
+3,Bus Number 5G, Kabela to Autonagar via Guru Nanak Colony Road,3
+4,Bus Number 252B, Hanuman Junction to PNBS,3
+5,Bus Number 3D, Kabela to Devinagar via Madhuranagar,3
+
