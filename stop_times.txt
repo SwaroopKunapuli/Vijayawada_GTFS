@@ -1,0 +1,2 @@
+trip_id,stop_id,arrival_time
+1,1,06:00:00

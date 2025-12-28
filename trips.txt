@@ -1,0 +1,7 @@
+route_id,service_id,trip_id,trip_headsign,direction_id
+1,mon-tues-wed-thurs-fri-sat-sun,3_Normal_Kabela_GovernmentPress,Government Press,0
+1,mon-tues-wed-thurs-fri-sat-sun,4_Normal_GovernmentPress_Kabela,Kabela,1
+2,mon-tues-wed-thurs-fri-sat-sun,5_Normal_Kabela_Autonagar,Autonagar,0
+2,mon-tues-wed-thurs-fri-sat-sun,6_Normal_Autonagar_Kabela,Kabela,1
+3,mon-tues-wed-thurs-fri-sat-sun,7_Normal_Kabela_Autonagar_GuruNanakColony,Autonagar via Guru Nanak Colony Road,0
+3,mon-tues-wed-thurs-fri-sat-sun,8_Normal_Autonagar_GuruNanakColony_Kabela,Kabela via Guru Nanak Colony Road
